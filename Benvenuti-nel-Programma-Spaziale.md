@@ -35,4 +35,6 @@ Prima di lanciare il gioco è possibile aprire la tab Settings e verificare che 
 
 ![Settings](https://github.com/SbekuMod/assets/blob/master/readme-imgs/4.png)
 
-### 6. Premi il pulsante Start Game e diamo inizio alla fine di questa avventura!
+### 6. Start Game!
+
+Non siamo responsabili di possibili incendi.
