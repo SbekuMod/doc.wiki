@@ -34,6 +34,9 @@ Documentario sul making of realizzato da NoClip, da vedere.
 ### [Easter Eggs](https://youtu.be/SQoqc_1nTgM)
 Una pergamena segreta contenente un QR Code, un satellite che mostra le foto dei bakers, una stanza nascosta all'interno di rovo oscuro: questo e molto altro negli easter eggs di Outer Wilds!
 
+### [Intervista al Lead Dev](https://youtu.be/Q2CeYsLjBEA)
+Contiene alcune informazioni interessanti, come la conferma che le meduse sono originarie del pianeta distrutto dal seme che ha generato Rovo Oscuro.
+
 
 ## Curiosità Meta
 Alcune curiosità sul meta non hanno trovato posto all'interno della SbekuMod sono state riportate qua.
