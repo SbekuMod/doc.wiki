@@ -37,4 +37,4 @@ Prima di lanciare il gioco è possibile aprire la tab Settings e verificare che 
 
 ### 6. Start Game!
 
-Non siamo responsabili di possibili incendi.
+Non siamo responsabili di possibili incendi alla piattaforma di lancio.
