@@ -21,7 +21,7 @@ Fatto? Bene, tempo di installare la Sbeku Mod!
 
 ### 3. Installare la **SbekuMod**
 
-Scarica l'ultima **[relese](https://github.com/SbekuMod/assets/releases/latest/download/LaStringa.SbekuMod.With.Assets.zip)** e scompatta il contenuto, `LaStringa.SbekuMod`, copiandolo all'interno di `OWML\Mods` dentro la directory dell'**Outer Wilds Mod Manager**. È possibile aprire la root directory di **OWMM** direttamente dal pulsante `MODS DIRECTORY`. Il percorso definitivo sarà: `%USERPROFILE%\AppData\Roaming\OuterWildsModManager\OWML\Mods\LaStringa.SbekuMod\`.
+Scarica l'ultima **[release](https://github.com/SbekuMod/assets/releases/latest/download/LaStringa.SbekuMod.With.Assets.zip)** e scompatta il contenuto, `LaStringa.SbekuMod`, copiandolo all'interno di `OWML\Mods` dentro la directory dell'**Outer Wilds Mod Manager**. È possibile aprire la root directory di **OWMM** direttamente dal pulsante `MODS DIRECTORY`. Il percorso definitivo sarà: `%USERPROFILE%\AppData\Roaming\OuterWildsModManager\OWML\Mods\LaStringa.SbekuMod\`.
 
 ### 4. Attivare la **SbekuMod**
 
