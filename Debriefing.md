@@ -39,7 +39,7 @@ Una pergamena segreta contenente un QR Code, un satellite che mostra le foto dei
 
 
 ## Curiosità Meta
-Alcune curiosità sul meta non hanno trovato posto all'interno della SbekuMod sono state riportate qua.
+Alcune curiosità sul meta che avevamo raccolto ma non hanno trovato posto all'interno della SbekuMod sono state riportate qua.
 * La navetta spaziale visibile su Sfrido è il modello della versione alpha del gioco.
 * È possibile morire prima che la statua si sincronizzi al nostro personaggio, nel caso succeda verrà mostrata la schermata "Non sei più un vita". 
 * Quasi tutti i nomi degli achievement sono riferimenti a qualcosa.
