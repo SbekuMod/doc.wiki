@@ -5,7 +5,7 @@ Tutto pronto per far decollare questa bellezza? Bene! Prima fai il backup dei sa
 | -------- | -------- |
 | Steam | %USERPROFILE%\AppData\LocalLow\Mobius Digital\Outer Wilds\SteamSaves\ |
 
-Fatti? Bene, tempo di installare la Sbeku Mod!
+Fatto? Bene, tempo di installare la Sbeku Mod!
 
 # La Sbeku Mod 
 
