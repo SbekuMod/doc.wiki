@@ -42,5 +42,11 @@ Contiene alcune informazioni interessanti, come la conferma che le meduse sono o
 Alcune curiosità sul meta non hanno trovato posto all'interno della SbekuMod sono state riportate qua.
 * La navetta spaziale visibile su Sfrido è il modello della versione alpha del gioco.
 * È possibile morire prima che la statua si sincronizzi al nostro personaggio, nel caso succeda verrà mostrata la schermata "Non sei più un vita". 
-* Quasi tutti i nomi degli achievemnt sono riferimenti a qualcosa, vedi la [wiki](https://outerwilds.fandom.com/wiki/Achievements). 
-  * L'achievement _Rigidbody_ (corporigido) è una reference ad un componente usato nel motore grafico Unity che rende un corpo soggetto alla gravità (informazione non presente nella wiki).
+* Quasi tutti i nomi degli achievement sono riferimenti a qualcosa.
+  * _Die Hard_ (Duri a morire), _Gone in 60 seconds_ (Fuori in 60 secondi) e _Deep Impact_ (Impatto profondo) sono riferimenti a film omonimi.
+  * _From The Hearth to the Moon_ (Da Tepore alla Luna) è un riferimento al quasi omonimo libro di Jules Verne.
+  * _It Belongs in a Museum_ (Starebbe bene in un museo!) è un riferimento ad un frase di Indiana Jones.
+  * _Pchooooooo!_ (Booooing) è un onomatopea utilizzata spesso nel webcomim Homestuck.
+  * _The Silenced Cartographer_ (Cartografia Interrotta) è un riferimento ad un omonima missione di Halo: Combat Evolved.
+  * _Harmonic Convergence_ (Convergenza Armonica) è un riferimento al primo evento mondiale di meditazione sincronizzata ([Wikipedia](https://en.wikipedia.org/wiki/Harmonic_Convergence)), 16-17 agosto 1987.
+  * _Rigidbody_ (corporigido) è una reference ad un componente usato nel motore grafico Unity che rende un corpo soggetto alla gravità (informazione non presente nella wiki).
