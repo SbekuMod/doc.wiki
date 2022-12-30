@@ -9,8 +9,8 @@ Supponiamo che manchino alcuni dialoghi di Chert che sono leggibili unicamente a
 In [questo sito](https://outerwilds.ventures/) è possibile vedere l'intero registro della nave al completo per individuare cosa manca, ma **attenzione: mostra anche il contenuto del dlc**, perciò sarebbe opportuno fare completismo post dlc oppure mostrare l'intero registro della nave nota per nota così che noi dello SOWCT possiamo individuare cosa manca con esattezza.
 
 ### Fortuna del principiante
-Questo non è stato inserito perché già ti era stato "spoilerato" durante l'ultima live.
-Consigliamo di utilizzare l'apposita opzione "cambia profilo" presente nel menù per creare un nuovo profilo e completare il gioco al primo loop. 
+Questo non è stato inserito perché già ti era stato "spoilerato" durante l'ultima live: consiste nel completare il gioco con il finale canonico (rimuovere il nucleo dal Progetto Gemello Cenere, riparare al vascello, andare all'occhio dell'universo) prima della fine del primo loop.
+Consigliamo di utilizzare l'apposita opzione "cambia profilo" presente nel menù per creare un nuovo profilo.
 
 **Attenzione: la SbekuMod è pensata per essere utilizzata con il gioco completo, non ha alcun problema con il nuovo profilo e tutto funzionerà perfettamente, semplicemente consigliamo di continuare sul vecchio profilo per fare gli altri achievements.**
 
@@ -19,8 +19,8 @@ Consigliamo di utilizzare l'apposita opzione "cambia profilo" presente nel menù
 Una rassegna dei contenuti più interessanti, per veri completisti.
 
 
-### [Documentario](https://www.youtube.com/watch?v=LbY0mBXKKT0)
-Documentario sul making of realizzato da NoClip, da vedere.
+### Documentario
+[Documentario sul making of realizzato da NoClip, da vedere](https://www.youtube.com/watch?v=LbY0mBXKKT0).
 
 
 ### Speedruns
@@ -31,11 +31,11 @@ Documentario sul making of realizzato da NoClip, da vedere.
 [Developers React](https://youtu.be/ZIK2uceHow8)
 
 
-### [Easter Eggs](https://youtu.be/SQoqc_1nTgM)
-Una pergamena segreta contenente un QR Code, un satellite che mostra le foto dei bakers, una stanza nascosta all'interno di rovo oscuro: questo e molto altro negli easter eggs di Outer Wilds!
+### Easter Eggs
+Una pergamena segreta contenente un QR Code, un satellite che mostra le foto dei bakers, una stanza nascosta all'interno di rovo oscuro: questo e molto altro [negli easter eggs di Outer Wilds](https://youtu.be/SQoqc_1nTgM)!
 
-### [Intervista al Lead Dev](https://youtu.be/Q2CeYsLjBEA)
-Contiene alcune informazioni interessanti, come la conferma che le meduse sono originarie del pianeta distrutto dal seme che ha generato Rovo Oscuro.
+### Intervista al Lead Dev
+[Contiene alcune informazioni interessanti, come la conferma che le meduse sono originarie del pianeta distrutto dal seme che ha generato Rovo Oscuro](https://youtu.be/Q2CeYsLjBEA).
 
 
 ## Curiosità Meta
