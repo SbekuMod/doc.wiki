@@ -1,5 +1,5 @@
 # Ecco il nostro pilota! 
-Tutto pronto per far decollare questa bellezza? Bene! Prima fai il backup dei salvataggi però.
+Tutto pronto per far decollare questa bellezza? Bene! Prima fai il backup dei salvataggi però, sia mai che vada Poggi.
 
 | Sistema  | Percorso |
 | -------- | -------- |
