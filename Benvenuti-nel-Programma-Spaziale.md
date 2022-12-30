@@ -29,7 +29,7 @@ A questo punto all'interno del Mod Manager compare l'opzione per abilitare la mo
 
 ![Attivare la SbekuMod](https://github.com/SbekuMod/assets/blob/master/readme-imgs/3.png)
 
-### 5. [Opzionale] Controllare le impostazioni. 
+### 5. [Opzionale] Le impostazioni. 
 
 Prima di lanciare il gioco è possibile aprire la tab Settings e verificare che il percorso con l'eseguibile sia quello giusto ed eventualmente modificarlo nel caso in cui non sia corretto. La lingua del gioco deve rimanere impostata su **italiano**.
 
