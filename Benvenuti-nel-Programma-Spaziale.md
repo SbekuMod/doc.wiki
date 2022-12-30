@@ -7,6 +7,8 @@ Tutto pronto per far decollare questa bellezza? Bene! Prima fai il backup dei sa
 
 Fatto? Bene, tempo di installare la Sbeku Mod!
 
+Nota: la mod non rimuove né modifica alcun contenuto esistente nel gioco e _in teoria_ non è necessario disattivarla per proseguire nel gioco, compreso il DLC (nel quale naturalmente non è stato modificato nulla).
+
 # La Sbeku Mod 
 
 ### 1. Outer Wilds Mod Manager
