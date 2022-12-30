@@ -13,7 +13,7 @@ Fatti? Bene, tempo di installare la Sbeku Mod!
 
 **OWMM** è il software principale per gestire le mod di Outer Wilds. È possibile scaricare l'installer dal **[sito ufficiale](https://outerwildsmods.com/mod-manager/)**, quindi procedere all'installazione.
 
-### 2. Outer Wild Mod Launcher
+### 2. Outer Wilds Mod Launcher
 
 **OWML** è il framework necessario, per installarlo è sufficiente lanciare **Outer Wilds Mod Manager** appena installato e premere sulla freccetta di Download a fianco a **OWML** nella tab Mods.
 
