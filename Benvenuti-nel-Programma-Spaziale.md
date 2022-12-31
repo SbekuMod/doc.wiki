@@ -40,8 +40,3 @@ Prima di lanciare il gioco è possibile aprire la tab Settings e verificare che 
 ### 6. Start Game!
 
 Non siamo responsabili di possibili incendi alla piattaforma di lancio.
-
-***
-
-Come?! Non sei ancora soddisfatto?! Ti mancano alcuni achievements?!
-Potresti andare a dare un'occhiata [**qua**](https://github.com/SbekuMod/doc/wiki/Debriefing).
