@@ -1,5 +1,3 @@
-# La SbekuMod 
-
 La SbekuMod non rimuove né modifica alcun contenuto esistente nel gioco, compreso _Echoes of the Eye_ del quale non è stato modificato nulla. Per proseguire nel gioco non è necessaria disinstallarla.
 
 ### 1. Outer Wilds Mod Manager
