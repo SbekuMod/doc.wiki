@@ -1,14 +1,14 @@
-## Achievement Rimanenti
-Questi due achievements non sono stati inseriti all'interno della SbekuMod.
+# Achievement rimanenti
+Questi due achievement non sono stati inseriti all'interno della _SbekuMod_.
 
-### Archeologo
+* Archeologo
 Consiste nel completare l'intero log della nave, purtroppo comprende alcune note che non vengono segnate con il classico "c'è altro da esplorare qui", perciò è molto complicato capire dai reupload delle live ciò che ti manca.
 
 Supponiamo che manchino alcuni dialoghi di Chert che sono leggibili unicamente a metà ciclo e raccogliere il nucleo rotto all'interno del vascello, ma è possibile ci sia altro.
 
 In [questo sito](https://outerwilds.ventures/) è possibile vedere l'intero registro della nave al completo per individuare cosa manca, ma **attenzione: mostra anche il contenuto del dlc**, perciò sarebbe opportuno fare completismo post dlc oppure mostrare l'intero registro della nave nota per nota così che noi dello SOWCT possiamo individuare cosa manca con esattezza.
 
-### Fortuna del principiante
+* Fortuna del principiante
 Questo non è stato inserito perché già ti era stato "spoilerato" durante l'ultima live: consiste nel completare il gioco con il finale canonico (rimuovere il nucleo dal Progetto Gemello Cenere, riparare al vascello, andare all'occhio dell'universo) prima della fine del primo loop.
 Consigliamo di utilizzare l'apposita opzione "cambia profilo" presente nel menù per creare un nuovo profilo.
 
