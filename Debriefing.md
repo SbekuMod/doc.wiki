@@ -4,7 +4,11 @@ Questi due achievement non sono stati inseriti all'interno della SbekuMod.
 * ### Archeologo
 Consiste nel completare l'intero log della nave, tuttavia comprende alcune note che non vengono segnate con "c'è altro da esplorare qui", perciò è molto complicato capire ciò che ti manca. Supponiamo che manchino alcuni dialoghi con Chert che sono leggibili unicamente a metà ciclo e raccogliere il nucleo rotto all'interno del vascello, ma è possibile ci sia altro.
 
-In [questo sito](https://outerwilds.ventures/) è possibile vedere l'intero registro della nave per individuare cosa manca, tuttavia bisogna prestare attenzione: è visibile anche il contenuto del DLC. Hai due alternative: fare completismo post DLC, oppure mostrare l'intero registro della nave nota per nota cosicché noi dello SOWCT si possa individuare con esattezza cosa manca.
+In [questo sito](https://outerwilds.ventures/) è possibile vedere l'intero registro della nave per individuare cosa manca, tuttavia bisogna prestare attenzione perché di default è visibile anche il contenuto del DLC.
+Questi sono i passaggi necessari per evitare problemi:
+1. "Hide spoilers", appena entrato.
+2. Togliere la spunta da "The Stranger" sulla sinistra, nella categoria "Ship Log Categories".
+3. Disabilitare la "Spoiler-free mode" in "Layer Controls".
 
 * ### Fortuna del principiante
 Questo non è stato inserito perché ti era già stato anticipato durante l'ultima live. Consiste nel completare il gioco con il finale canonico, ossia rimuovere il nucleo dal Progetto Gemello Cenere, riparare il Vascello e andare all'Occhio dell'universo, prima della fine del primo loop. 
