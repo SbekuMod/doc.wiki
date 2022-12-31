@@ -2,10 +2,11 @@
 Questi due achievement non sono stati inseriti all'interno della SbekuMod.
 
 * ### Archeologo
-Consiste nel completare l'intero log della nave, tuttavia comprende alcune note che non vengono segnate con "c'è altro da esplorare qui", perciò è molto complicato capire ciò che ti manca. Supponiamo che manchino alcuni dialoghi con Chert che sono leggibili unicamente a metà ciclo e raccogliere il nucleo rotto all'interno del vascello, ma è possibile ci sia altro.
+Consiste nel completare l'intero log della nave (DLC escluso), tuttavia comprende alcune note che non vengono segnate con "c'è altro da esplorare qui", perciò è molto complicato capire ciò che ti manca. Supponiamo che manchino alcuni dialoghi con Chert leggibili unicamente a metà ciclo e raccogliere il nucleo rotto all'interno del vascello, ma è possibile ci sia altro.
 
-In [questo sito](https://outerwilds.ventures/) è possibile vedere l'intero registro della nave per individuare cosa manca, tuttavia bisogna prestare attenzione perché di default è visibile anche il contenuto del DLC.
-Questi sono i passaggi necessari per evitare problemi:
+In [questo sito](https://outerwilds.ventures/) è possibile vedere l'intero registro della nave per individuare cosa manca, tuttavia bisogna prestare attenzione perché di default è visibile anche il contenuto del DLC. C'è un metodo per nascondere i contenuti spoiler, ma anche così, per qualche secondo, **la disposizione e quantità delle schede (oscurate) del DLC è comunque visibile**. Tieni conto che puoi anche decidere di completare il log dopo aver giocato il DLC, ma in quel caso dovrai tornare su eventi/fatti estranei all'... Estraneo. 
+
+In caso tu decida di completarlo adesso, questi sono i passaggi necessari per evitare problemi:
 1. "Hide spoilers", appena entrato.
 2. Togliere la spunta da "The Stranger" sulla sinistra, nella categoria "Ship Log Categories".
 3. Disabilitare la "Spoiler-free mode" in "Layer Controls".
