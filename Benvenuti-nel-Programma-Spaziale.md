@@ -7,9 +7,9 @@ Tutto pronto per far decollare questa bellezza? Bene! Prima fai il backup dei sa
 
 Fatto? Bene, tempo di installare la Sbeku Mod!
 
-# La Sbeku Mod 
+# La SbekuMod 
 
-La SbekuMod non rimuove né modifica alcun contenuto esistente nel gioco, compreso il DLC del quale non è stato modificato nulla.
+La SbekuMod non rimuove né modifica alcun contenuto esistente nel gioco, compreso _Echoes of the Eye_ del quale non è stato modificato nulla.
 
 ### 1. Outer Wilds Mod Manager
 
