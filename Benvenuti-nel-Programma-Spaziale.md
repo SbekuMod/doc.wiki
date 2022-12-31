@@ -1,12 +1,3 @@
-# Ecco il nostro pilota! 
-Tutto pronto per far decollare questa bellezza? Bene! Prima fai il backup dei salvataggi però, sia mai che vada Poggi.
-
-| Sistema  | Percorso |
-| -------- | -------- |
-| Steam | %USERPROFILE%\AppData\LocalLow\Mobius Digital\Outer Wilds\SteamSaves\ |
-
-Fatto? Bene, tempo di installare la Sbeku Mod!
-
 # La SbekuMod 
 
 La SbekuMod non rimuove né modifica alcun contenuto esistente nel gioco, compreso _Echoes of the Eye_ del quale non è stato modificato nulla. Per proseguire nel gioco non è necessaria disinstallarla.
