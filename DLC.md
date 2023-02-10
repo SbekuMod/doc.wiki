@@ -2,7 +2,7 @@ Oramai non è più necessario guidarti mano nella mano, perciò [**clicca qua**]
 
 Se comunque non hai memoria dei passaggi da fare per l'installazione, la [**vecchia guida**](https://github.com/SbekuMod/doc/wiki/2.-SbekuMod) è ancora disponibile e ancora valida :)
 
-Mi raccomando: backup dei salvataggi, sia mai che... lo sai.
+Mi raccomando: backup dei salvataggi, sia mai che...
 
 | Sistema  | Percorso |
 | -------- | -------- |
