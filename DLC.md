@@ -1,4 +1,4 @@
-Oramai non è più necessario guidarti mano nella mano, perciò [**clicca qua**](https://github.com/SbekuMod/doc/releases/download/latest/LaStringa.SbekuMod.zip) per scaricare la nuova versione della mod e darti alla pazza gioia. 
+Oramai non è più necessario guidarti mano nella mano, perciò [**clicca qua**](https://github.com/SbekuMod/doc/releases/latest/download/LaStringa.SbekuMod.zip) per scaricare la nuova versione della mod e darti alla pazza gioia. 
 
 Se comunque non hai memoria dei passaggi da fare per l'installazione, la [**vecchia guida**](https://github.com/SbekuMod/doc/wiki/2.-SbekuMod) è ancora disponibile e sempre valida :)
 
